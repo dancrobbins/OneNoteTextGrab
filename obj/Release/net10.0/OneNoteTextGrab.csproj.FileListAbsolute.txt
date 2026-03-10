@@ -1,0 +1,4 @@
+C:\Users\danrobbins\Code\Personal\OneNoteTextGrab\obj\Release\net10.0\OneNoteTextGrab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danrobbins\Code\Personal\OneNoteTextGrab\obj\Release\net10.0\OneNoteTextGrab.AssemblyInfoInputs.cache
+C:\Users\danrobbins\Code\Personal\OneNoteTextGrab\obj\Release\net10.0\OneNoteTextGrab.AssemblyInfo.cs
+C:\Users\danrobbins\Code\Personal\OneNoteTextGrab\obj\Release\net10.0\OneNoteTextGrab.csproj.CoreCompileInputs.cache

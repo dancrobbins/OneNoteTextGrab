@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <!-- Custom MSBuild target to run the app via 'dotnet msbuild -t:RunApp' -->
+  <Target Name="RunApp">
+    <Exec Command="dotnet run --project &quot;$(MSBuildProjectFullPath)&quot;" />
+  </Target>
+
+</Project>

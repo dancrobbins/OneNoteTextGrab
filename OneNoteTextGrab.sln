@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OneNoteTextGrab", "OneNoteTextGrab.csproj", "{2EDEA7CD-3EEA-92E0-E1EE-D5BF89E11AFC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2EDEA7CD-3EEA-92E0-E1EE-D5BF89E11AFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EDEA7CD-3EEA-92E0-E1EE-D5BF89E11AFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EDEA7CD-3EEA-92E0-E1EE-D5BF89E11AFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EDEA7CD-3EEA-92E0-E1EE-D5BF89E11AFC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BFCD9853-B386-45D6-AC9C-FC9584ED41BF}
+	EndGlobalSection
+EndGlobal

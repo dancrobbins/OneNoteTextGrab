@@ -1,0 +1,14 @@
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\obj\Debug\net8.0-windows\OneNoteTextGrab.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\obj\Debug\net8.0-windows\OneNoteTextGrab.AssemblyInfoInputs.cache
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\obj\Debug\net8.0-windows\OneNoteTextGrab.AssemblyInfo.cs
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\obj\Debug\net8.0-windows\OneNoteTextGrab.csproj.CoreCompileInputs.cache
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\bin\Debug\net8.0-windows\OneNoteTextGrab.exe
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\bin\Debug\net8.0-windows\OneNoteTextGrab.deps.json
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\bin\Debug\net8.0-windows\OneNoteTextGrab.runtimeconfig.json
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\bin\Debug\net8.0-windows\OneNoteTextGrab.dll
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\bin\Debug\net8.0-windows\OneNoteTextGrab.pdb
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\obj\Debug\net8.0-windows\OneNoteTextGrab.dll
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\obj\Debug\net8.0-windows\refint\OneNoteTextGrab.dll
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\obj\Debug\net8.0-windows\OneNoteTextGrab.pdb
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\obj\Debug\net8.0-windows\OneNoteTextGrab.genruntimeconfig.cache
+c:\Users\danrobbins\Code\Personal\OneNoteTextGrab\obj\Debug\net8.0-windows\ref\OneNoteTextGrab.dll
